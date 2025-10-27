@@ -11,4 +11,5 @@ class Product extends Model
 
     // ✅ এখানে mass assignable fields declare করা
     protected $fillable = ['name', 'price', 'description'];
+    protected $table = 'products';
 }

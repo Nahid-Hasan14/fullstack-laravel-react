@@ -4,6 +4,7 @@ import ProductList from '../Pages/ProductList'
 import AddProduct from '../Pages/AddProduct'
 import EditProduct from '../Pages/EditProduct'
 import ProductView from '../Pages/ProductView'
+import MultipleSelect from '../Pages/MultipleSelect'
 
 export default function AppRoutes() {
   return (
@@ -12,6 +13,7 @@ export default function AppRoutes() {
         <Route path="/add-product" element={<AddProduct />} />
         <Route path="/product/:id" element={<ProductView />} />
         <Route path="/edit/:id" element={<EditProduct />} />
+        <Route path="/multiple/select" element={<MultipleSelect />} />
       </Routes>
   )
 }
